@@ -1,0 +1,24 @@
+body {
+    font-family: Arial,  sans-serif; /* La famiglia del font */
+    font-size: 11px; /* La dimensione del font principale nei tag <p></p> */
+    background-image: url("OIP.webp"); /* L'immagine dello sfondo della pagina web */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #000000; /* Il colore del testo */ 
+}
+h1 {
+    color: #1ac72efe; /* Il colore dell'intestazione */
+    font-size: 24px; /* La dimensione del font dell'intestazione */
+    animation: mia_animazione 5s infinite;
+}
+@keyframes mia_animazione{
+    0% { font-size: 50px;
+        color: red; }
+    20% { font-size: 20px;
+        color: green; }
+    50% { font-size: 30px;
+        color: blue; }
+  100% { font-size: 50px;
+        color: blue; }
+}
